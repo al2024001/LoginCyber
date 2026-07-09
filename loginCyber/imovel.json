@@ -1,0 +1,21 @@
+{
+    "referencia": "AU_AL_352_1",
+    "tipo_imovel": "Apartamento",
+    "tipologia": "T1",
+    "negocio": "Venda",
+    "aBruta": "65",
+    "aUtil": "65",
+    "aTerreno": "65",
+    "ano": "2026",
+    "energia": "A",
+    "construcao": "Moderna",
+    "andar": "1",
+    "status": "Novos",
+    "vista": ["Cidade","Mar"],
+    "equipamentos": ["Elevador","Piscina","Garagem"],
+    "orientacao": ["Sul","Este"],
+    "proximo": ["Bombeiros","Praia"],
+    "descricao": "Apresentamos este fantástico apartamento inserido no exclusivo empreendimento Lobos ",
+    "preco": "370000",
+    "fotos":"C:/Users/estagio/Desktop/fotos"
+}
