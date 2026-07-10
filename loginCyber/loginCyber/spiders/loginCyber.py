@@ -111,7 +111,7 @@ class CyberSpider(scrapy.Spider):
     SELECIONAR_FOTOS="input[type='file'][accept='.jpg, .jpeg']"
     SELECIONAR_FECHAR = "button:has-text('Fechar')"
     SELECIONAR_ENVIAR_FOTO ="button:has(.q-icon.material-icons:text-is('send'))"
-    TIMEOUT=750
+    TIMEOUT=3000
     def start_requests(self):
         with open("imovel.json","r",encoding="utf-8") as f:
             dados=json.load(f)

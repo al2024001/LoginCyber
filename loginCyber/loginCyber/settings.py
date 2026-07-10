@@ -13,7 +13,7 @@ DOWNLOAD_HANDLERS={
 TWISTED_REACTOR="twisted.internet.asyncioreactor.AsyncioSelectorReactor"
 PLAYWRIGHT_BROWSER_TYPE="chromium"
 PLAYWRIGHT_LAUNCH_OPTIONS={
-    "headless":True,
+    "headless":False,
     "timeout":30000,
 }
 ITEM_PIPELINES={
